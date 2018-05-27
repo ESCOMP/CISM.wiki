@@ -7,3 +7,5 @@ To apply bug fixes to both master and release-cism2.1:
 3. Merge bug-fix branch into release-cism2.1
 
 4. Rebase bug-fix branch onto release-cism2.1-nohist, then merge it into that branch
+
+5. Make sure that release-cism2.1-nohist is still identical to release-cism2.1 (a git diff between those branches should show no diffs)
