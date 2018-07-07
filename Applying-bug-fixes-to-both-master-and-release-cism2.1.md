@@ -1,6 +1,9 @@
 To apply bug fixes to both master and release-cism2.1:
 
-1. Make the branch off of a commit that exists on both master and release-cism2.1. One such commit is a5b85317ebc38bdea7d4bf34c9f0a47d1c6e9ac8 - which is the commit on master from which the release-cism2.1 branch originated.
+1. Make the branch off of a commit that exists on both master and
+   release-cism2.1. Currently, we are trying to keep everything on
+   release-cism2.1 also on master, so you can do this by branching off
+   of the head of release-cism2.1.
 
 2. Merge bug-fix branch into master
 
